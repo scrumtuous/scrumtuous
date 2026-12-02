@@ -144,7 +144,7 @@ let toastTimer;function toast(msg){let t=el('#toast');if(!t)return;t.textContent
 if('IntersectionObserver'in window){const o=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in');o.unobserve(entry.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>o.observe(e))}else document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));
 
 
-if(location.protocol==='file:')document.querySelectorAll('a[href="dashboard.html"]').forEach(a=>a.hidden=true);
+if(location.protocol==='file:')document.querySelectorAll('a[href="http://hackathon.theserverside.com"]').forEach(a=>a.hidden=true);
 function celebrate(card){const r=card.getBoundingClientRect();card.classList.remove('burst');void card.offsetWidth;card.classList.add('burst');confetti(r.left+r.width/2,r.top+r.height/2,36);setTimeout(()=>card.classList.remove('burst'),540)}
 for(const card of document.querySelectorAll('.qcard')){card.addEventListener('click',e=>{if(e.target.closest('a'))return;celebrate(card)});card.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!e.target.closest('a,button')){e.preventDefault();celebrate(card)}})}
 for(const b of document.querySelectorAll('.filters button'))b.addEventListener('click',()=>{const selected=b.dataset.filter;document.querySelectorAll('.filters button').forEach(el=>el.setAttribute('aria-pressed',el===b?'true':'false'));let shown=0;for(const card of document.querySelectorAll('.qcard')){const visible=selected==='ALL'||card.dataset.category===selected;card.hidden=!visible;if(visible)shown++}toast(shown+' research cards in this category ✨');if(!reduced)confetti(innerWidth*.6,180,18)});
