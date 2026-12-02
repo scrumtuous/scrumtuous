@@ -64,8 +64,90 @@ button,a{font:inherit}button{cursor:pointer}a{color:#86e4f9;text-decoration:none
 @media(prefers-reduced-motion:reduce){.agent-avatar,.agent-arrow{animation:none!important}.mast .nav .agent-link{transform:none!important}}
 
 </style>
+
+<!-- Search-engine exclusions: cooperative crawlers must be able to see these directives. -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot-news" content="noindex, nofollow, noarchive, nosnippet">
+
+<style id="traice-access-style">
+  /* Presentation gate: genuine access control must additionally be configured at the server. */
+  html:not(.traice-unlocked) body > :not(#traice-access-gate) { display: none !important; }
+  html:not(.traice-unlocked) body { overflow: hidden !important; }
+  #traice-access-gate { min-height:100vh; display:grid; place-items:center; padding:28px 16px;
+    background:radial-gradient(ellipse at 30% 0%,#24385a 0%,transparent 50%),
+               radial-gradient(ellipse at 100% 100%,#36205b 0%,transparent 55%),#0b1020;
+    color:#eaf1ff; font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; position:relative; z-index:9999; }
+  html.traice-unlocked #traice-access-gate { display:none !important; }
+  .ta-card { width:min(100%,440px);padding:36px;border:1px solid #51759b;border-radius:25px;
+    background:linear-gradient(145deg,#182942,#101a2c);box-shadow:0 24px 90px #000a,0 0 50px #56d6e721; }
+  .ta-spy {font-size:58px;line-height:1;text-align:center;filter:drop-shadow(0 0 19px #aa93ff88);animation:ta-peek 2.7s ease-in-out infinite;}
+  @keyframes ta-peek { 0%,85%,100%{transform:rotate(0)} 90%{transform:rotate(-12deg)} 96%{transform:rotate(10deg)} }
+  .ta-kicker {text-align:center;color:#56d6e7;letter-spacing:.21em;text-transform:uppercase;font-weight:900;font-size:12px;margin:17px 0 8px}
+  .ta-heading {text-align:center;font-size:34px;font-weight:950;letter-spacing:-.05em;line-height:1.08;margin:0 0 13px}
+  .ta-heading span {color:#69e0ae}
+  .ta-sub {text-align:center;color:#a8bad3;font-size:13px;line-height:1.55;margin:0 0 25px}
+  .ta-label {display:block;color:#d3e4f7;margin:14px 0 6px;font-size:12px;font-weight:800;letter-spacing:.05em}
+  .ta-input {box-sizing:border-box;width:100%;border:1px solid #4d6585;border-radius:11px;background:#0f192b;color:#f4f8ff;padding:13px 14px;font:inherit;font-size:16px}
+  .ta-input:focus {outline:2px solid #56d6e7;outline-offset:2px}
+  .ta-submit {display:block;width:100%;margin-top:23px;border:0;border-radius:12px;padding:14px 18px;
+    color:#071624;background:linear-gradient(110deg,#63e1e8,#a2a6ff,#69e0ae);font-size:14px;font-weight:950;cursor:pointer;transition:transform .2s,filter .2s}
+  .ta-submit:hover,.ta-submit:focus {transform:translateY(-2px);filter:brightness(1.12)}
+  .ta-error {color:#ffb3bd;font-size:12px;min-height:23px;margin:10px 0 0;text-align:center}
+  .ta-note {text-align:center;color:#90a7c1;font-size:11px;margin:7px 0 0}
+  @media(prefers-reduced-motion:reduce){.ta-spy{animation:none}.ta-submit{transition:none}}
+</style>
+
 </head>
 <body>
+<!-- Lightweight in-browser presentation gate. Server-side authentication is required for true secrecy. -->
+<section id="traice-access-gate" aria-labelledby="traice-access-title">
+  <div class="ta-card">
+    <div class="ta-spy" aria-hidden="true">🕵️‍♂️</div>
+    <p class="ta-kicker">TRAICE · Classified-ish access</p>
+    <h1 id="traice-access-title" class="ta-heading">Agent, <span>identify yourself.</span></h1>
+    <p class="ta-sub">Only highly trained operatives may observe these dangerously enthusiastic AI adoption statistics.</p>
+    <form id="traice-access-form" autocomplete="on">
+      <label class="ta-label" for="traice-access-user">Agent ID</label>
+      <input class="ta-input" id="traice-access-user" name="username" type="text" autocomplete="username" required spellcheck="false">
+      <label class="ta-label" for="traice-access-pass">Secret handshake (password)</label>
+      <input class="ta-input" id="traice-access-pass" name="password" type="password" autocomplete="current-password" required>
+      <button class="ta-submit" type="submit">🔓 DECLASSIFY THE GOOD VIBES</button>
+      <p class="ta-error" id="traice-access-error" role="alert" aria-live="polite"></p>
+    </form>
+    <p class="ta-note">License to prompt · 007½</p>
+  </div>
+</section>
+<script id="traice-gate-script">
+(() => {
+  'use strict';
+  const sessionKey = 'traice_showcase_access_v1';
+  const gate = document.getElementById('traice-access-gate');
+  const form = document.getElementById('traice-access-form');
+  const username = document.getElementById('traice-access-user');
+  const password = document.getElementById('traice-access-pass');
+  const error = document.getElementById('traice-access-error');
+  const unlock = () => { document.documentElement.classList.add('traice-unlocked'); gate.hidden = true; };
+  // This checks a presentation password in JavaScript, NOT a secure server-side login.
+  // The same session works across the three pages when served from one origin.
+  try { if (sessionStorage.getItem(sessionKey) === 'yes') { unlock(); return; } } catch (_) {}
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (username.value.trim() === 'traice' && password.value === 'traice') {
+      try { sessionStorage.setItem(sessionKey, 'yes'); } catch (_) {}
+      unlock();
+      password.value = '';
+    } else {
+      error.textContent = 'ACCESS DENIED. Even Agent 007½ knows that is the wrong code.';
+      password.value = '';
+      password.focus();
+    }
+  });
+  username.focus();
+})();
+</script>
+
 
 <div class="wrap"><header class="mast"><a class="brand" href="ai-adoption-with-traice.html">TRAICE <em>/ INDUSTRY INTELLIGENCE</em></a><nav class="nav" aria-label="Site navigation"><a href="ai-adoption-with-traice.html" >The big idea</a><a href="radiology-story.html" aria-current="page">Radiology signal</a><a class="agent-link" href="http://hackathon.theserverside.com/" target="_blank" rel="noopener noreferrer" title="Pssst! TRAICE AGENT. Licensed to prompt. Very unclassified." aria-label="Open TRAICE AGENT (external site, opens in a new tab)">
 <svg class="agent-avatar" viewBox="0 0 76 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
