@@ -106,7 +106,7 @@ let toastTimer;function toast(msg){let t=el('#toast');if(!t)return;t.textContent
 if('IntersectionObserver'in window){const o=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in');o.unobserve(entry.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>o.observe(e))}else document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));
 
 
-if(location.protocol==='file:')document.querySelectorAll('a[href="dashboard.html"]').forEach(a=>a.hidden=true);
+if(location.protocol==='file:')document.querySelectorAll('a[href="http://hackathon.theserverside.com/dashboard.html"]').forEach(a=>a.hidden=true);
 const SERIES=[{"year":2022,"ai":50,"rad":1850},{"year":2023,"ai":55,"rad":2014},{"year":2024,"ai":78,"rad":1880},{"year":2025,"ai":88,"rad":1759},{"year":2026,"ai":null,"rad":1741}];
 const svgNS='http://www.w3.org/2000/svg';let activeView='indexed';
 const fmtNum=n=>n===null?'—':new Intl.NumberFormat('en-US',{maximumFractionDigits:1}).format(n);
