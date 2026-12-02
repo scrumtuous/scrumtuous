@@ -26,12 +26,72 @@ body.chaos .qcard:hover{animation:wiggle .5s infinite}body.chaos .hero h1{animat
 
 
 .signalmap{display:grid;grid-template-columns:1fr auto 1.35fr;gap:16px;align-items:center;margin:10px 0 18px}.signal-origin{background:radial-gradient(circle at 100% 0,#225b6f,#17283f 66%);border:1px solid #34758b;border-radius:21px;padding:25px;min-height:225px;display:flex;flex-direction:column;justify-content:center}.signal-origin strong{font-size:clamp(43px,5vw,66px);color:var(--cyan);letter-spacing:-.07em;line-height:1}.signal-origin span{display:block;color:var(--muted);font-size:12px;margin-top:14px}.signal-arrow{font-size:43px;color:var(--violet);animation:float 1.4s infinite alternate}.signal-dest{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.signal-dest>div{background:#17263b;border:1px solid #344b64;border-radius:17px;padding:17px}.signal-dest strong{display:block;font-size:24px;color:var(--green);letter-spacing:-.05em}.signal-dest span{color:#b5c7de;font-size:12px}.signal-dest small{font-size:10px;color:var(--muted)}.signal-note{font-size:12px;color:#aec3df;margin-top:11px}.signal-head{display:flex;gap:20px;justify-content:space-between;align-items:flex-end;margin:16px 0}.signal-head h2{font-size:clamp(26px,3.5vw,44px);margin:8px 0}.signal-head p{max-width:390px;font-size:13px}@media(max-width:810px){.signalmap{grid-template-columns:1fr}.signal-arrow{transform:rotate(90deg);justify-self:center}.signal-dest{grid-template-columns:repeat(2,1fr)}.signal-head{display:block}}
+
+/* Operative: a completely original, deliberately overdramatic cartoon spy button.
+   The URL is the hackathon team's agent site; no additional image assets needed. */
+.mast{flex-wrap:wrap}
+.mast .nav{justify-content:flex-end}
+.mast .nav .agent-link{
+  position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:10px;
+  min-height:66px;padding:5px 12px 5px 5px;border-radius:17px;
+  border:2px solid #76f8df;color:#fff;text-decoration:none;
+  background:linear-gradient(120deg,#4b247e 0%,#16465e 52%,#226c65 100%);
+  box-shadow:0 0 0 3px #56d6e72b,0 0 25px #aa93ff70,inset 0 0 18px #73f4e025;
+  transform:rotate(-2deg);transition:transform .24s cubic-bezier(.2,1.8,.5,1),box-shadow .24s,filter .24s;
+}
+.mast .nav .agent-link::after{
+  content:"Psst... this link is CLASSIFIED-ish 🤫";
+  position:absolute;right:0;top:calc(100% + 9px);z-index:21;
+  padding:8px 12px;border-radius:12px;background:#fce879;color:#102039;
+  font-weight:950;font-size:11px;letter-spacing:0;line-height:1.3;text-transform:none;
+  box-shadow:0 9px 30px #0007;white-space:nowrap;
+  opacity:0;visibility:hidden;transform:translateY(-6px) rotate(3deg);
+  transition:opacity .18s,transform .18s,visibility .18s;pointer-events:none;
+}
+.mast .nav .agent-link:hover,.mast .nav .agent-link:focus-visible{
+  transform:translateY(-5px) rotate(2deg) scale(1.055);
+  color:white;border-color:#fce879;
+  box-shadow:0 0 0 4px #fce87930,0 0 35px #b28bffb0,0 14px 35px #0007;
+  background:linear-gradient(120deg,#7a30a9,#145d78,#0a755f);
+}
+.mast .nav .agent-link:hover::after,.mast .nav .agent-link:focus-visible::after{
+  opacity:1;visibility:visible;transform:translateY(0) rotate(3deg);
+}
+.agent-avatar{width:53px;height:53px;flex-shrink:0;filter:drop-shadow(0 0 7px #72f6ef8c);transform-origin:50% 70%;animation:agent-peek 3.4s ease-in-out infinite}
+.agent-copy{display:flex;flex-direction:column;gap:0;line-height:1.1;white-space:nowrap}
+.agent-title{font-size:14px;letter-spacing:.055em;font-weight:1000;color:#fff}
+.agent-subtitle{font-size:9px;letter-spacing:.09em;font-weight:900;color:#e7e68e;margin-top:5px}
+.agent-arrow{font-size:17px;color:#c6ffeb;align-self:flex-start;margin:5px 0 0 0;animation:agent-flash 2s ease-in-out infinite}
+@keyframes agent-peek{0%,85%,100%{transform:rotate(0)}89%{transform:rotate(-11deg)}95%{transform:rotate(12deg)}}
+@keyframes agent-flash{0%,70%,100%{opacity:1}80%{opacity:.28}}
+@media(max-width:850px){.mast .nav{width:100%;justify-content:flex-start}.mast .nav .agent-link{margin-top:6px}}
+@media(max-width:420px){.mast .nav .agent-link{min-height:59px}.agent-avatar{height:46px;width:46px}.agent-title{font-size:12px}.agent-subtitle{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.agent-avatar,.agent-arrow{animation:none!important}.mast .nav .agent-link{transform:none!important}}
+
 </style>
 </head>
 <body>
 
 <div class="wrap">
-<header class="mast"><a class="brand" href="ai-adoption-with-traice.html">TRAICE <em>/ INDUSTRY INTELLIGENCE</em></a><nav class="nav" aria-label="Site navigation"><a href="ai-adoption-with-traice.html" aria-current="page">The big idea</a><a href="radiology-story.html" >Radiology signal</a><a href="dashboard.html" title="Opens the project dashboard when these pages are placed in the Traice project">Traice data ↗</a></nav></header>
+<header class="mast"><a class="brand" href="ai-adoption-with-traice.html">TRAICE <em>/ INDUSTRY INTELLIGENCE</em></a><nav class="nav" aria-label="Site navigation"><a href="ai-adoption-with-traice.html" aria-current="page">The big idea</a><a href="radiology-story.html" >Radiology signal</a><a href="dashboard.html" title="Opens the project dashboard when these pages are placed in the Traice project">Traice data ↗</a><a class="agent-link" href="http://hackaton.theserverside.com/" target="_blank" rel="noopener noreferrer" title="Pssst! TRAICE AGENT. Licensed to prompt. Very unclassified." aria-label="Open TRAICE AGENT (external site, opens in a new tab)">
+<svg class="agent-avatar" viewBox="0 0 76 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<circle cx="38" cy="38" r="35" fill="#11273D" stroke="#73F4E0" stroke-width="2"/>
+<path d="M18 63c4-13 13-18 20-18s16 5 20 18" fill="#314860" stroke="#B1ADFF" stroke-width="2.2"/>
+<path d="M33 47l5 6 5-6-5 19z" fill="#FE6587"/>
+<path d="M27 50l11 12-7-1-6-8m24-3L38 62l7-1 6-8" stroke="#A2E8FF" stroke-width="2"/>
+<ellipse cx="38" cy="34" rx="14" ry="16" fill="#F3C6A1"/>
+<path d="M22 31h13c2 0 4 2 4 4v4H29c-4 0-7-3-7-8Zm32 0H41c-2 0-4 2-4 4v4h10c4 0 7-3 7-8Z" fill="#10131F"/>
+<path d="M33 33h10" stroke="#10131F" stroke-width="3"/>
+<path d="M32 43q4-5 6-1 2-4 6 1-5 5-6 0-1 5-6 0" fill="#181420"/>
+<path d="M12 27c10 5 41 5 52 0l-3-6H15l-3 6Z" fill="#172137" stroke="#A8A8FB" stroke-width="2"/>
+<path d="M24 21 28 8h20l4 13" fill="#172137" stroke="#A8A8FB" stroke-width="2"/>
+<path d="M26 17h24" stroke="#73F4E0" stroke-width="3"/>
+<circle cx="61" cy="49" r="8" fill="#FBE46B" stroke="#15253B" stroke-width="2"/>
+<path d="m61 44 1.5 3.7 4 .3-3 2.5 1 4-3.5-2-3.4 2 .9-4-3-2.5 4-.3Z" fill="#1B3850"/>
+</svg>
+<span class="agent-copy"><span class="agent-title">🚨 TRAICE AGENT</span><span class="agent-subtitle">LICENSE TO PROMPT · 007½</span></span>
+<span class="agent-arrow" aria-hidden="true">↗</span>
+</a></nav></header>
 <main id="top">
 <section class="hero">
   <div class="hero-copy reveal">
@@ -90,6 +150,15 @@ for(const card of document.querySelectorAll('.qcard')){card.addEventListener('cl
 for(const b of document.querySelectorAll('.filters button'))b.addEventListener('click',()=>{const selected=b.dataset.filter;document.querySelectorAll('.filters button').forEach(el=>el.setAttribute('aria-pressed',el===b?'true':'false'));let shown=0;for(const card of document.querySelectorAll('.qcard')){const visible=selected==='ALL'||card.dataset.category===selected;card.hidden=!visible;if(visible)shown++}toast(shown+' research cards in this category ✨');if(!reduced)confetti(innerWidth*.6,180,18)});
 el('#party').addEventListener('click',e=>{const on=document.body.classList.toggle('chaos');e.currentTarget.setAttribute('aria-pressed',String(on));e.currentTarget.textContent=on?'🪩 TURN DOWN THE HYPE':'🪩 MAXIMUM HYPE';confetti(innerWidth*.5,innerHeight*.35,110);toast(on?'PARTY MODE: scientifically unnecessary, emotionally delightful.':'Hype levels safely restored.')});
 el('#rain').addEventListener('click',()=>{for(let i=0;i<4;i++)setTimeout(()=>confetti((.2+i*.2)*innerWidth,120,45),i*140);toast('AI Adoption with Traice! LET’S GOOOO 🚀')});
+
+
+// Celebrate the launch without delaying navigation: the external agent opens in a new tab.
+const traiceAgentLink=document.querySelector('.agent-link');
+if(traiceAgentLink)traiceAgentLink.addEventListener('click',()=>{
+  const bounds=traiceAgentLink.getBoundingClientRect();
+  confetti(bounds.left+bounds.width/2,bounds.top+bounds.height/2,55);
+  toast('Agent 007½ activated. Your mission: prompt responsibly. 🕵️');
+});
 
 </script>
 </body>
