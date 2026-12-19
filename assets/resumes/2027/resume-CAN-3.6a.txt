@@ -1,0 +1,317 @@
+First name: Cameron 
+Last Name: McKenzie
+Location: Toronto, ON
+Email: cameron.mckenzie@mcnz.com
+Mobile Phone: (647) 499-7181
+
+EMPLOYMENT HISTORY
+
+First name: Cameron 
+Last Name: McKenzie
+Location: Toronto, ON
+Email: agentic@mcnz.com
+Mobile Phone: (647) 499-7181
+
+EMPLOYMENT HISTORY
+
+Company: Xennial Innovations Inc.
+Job Title: Director of Generative & Agentic AI Engineering
+Location: Toronto, ON, Canada
+07/2018 - 12/2026
+- Established, grew and led an enterprise Generative and Agentic AI engineering practice, overseeing technical strategy, capability development, consulting engagements and solution delivery.
+- Operated as a hands-on technical leader and player-coach, actively contributing to solution architecture, application development, technical demonstrations, proofs of concept and production implementations.
+- Identified consulting opportunities, developed client accounts, shaped commercial proposals, supported pre-sales engagements and established business cases for enterprise AI transformation initiatives.
+- Developed trusted relationships with senior client stakeholders, engineering leaders and business executives, translating complex AI capabilities into practical solutions and measurable business outcomes.
+- Spearheaded Agentic SDLC transformation initiatives using Claude Code, GitHub Copilot, Cursor, OpenAI Codex and Google Antigravity to improve developer productivity, engineering quality and software delivery velocity.
+- Developed enterprise AI adoption roadmaps aligned with organizational objectives, operational efficiency, engineering productivity, digital transformation and measurable return on investment.
+- Established AI governance frameworks encompassing responsible AI, regulatory compliance, model risk management, data privacy, secure tool execution, auditability and enterprise security standards.
+- Developed executive-level KPI frameworks measuring AI adoption, developer productivity, engineering throughput, code review efficiency, model accuracy, operational reliability and realized business value.
+- Delivered Xennial's first scaled Agentic AI capability in under four months through strategic delivery planning, cross-functional coordination and proactive risk mitigation.
+- Successfully launched 12 AI-infused products in 24 months through LLM-enabled tooling and spec-driven development strategies.
+- Directed a complex technical initiative spanning five organizational units, reducing delivery time by 77% against historical benchmarks and improving service availability from 98.7% to 99.85%.
+- Developed a portfolio of seven separate consulting engagements spanning cloud reliability, enterprise architecture, data science, Generative AI and agentic engineering.
+- Spun off a separate Atlassian practice focused on Agile, Scrum and integration of Jira Software and Jira Product Discovery with Anthropic APIs and spec-driven design.
+- Made Xennial Innovations an Anthropic Claude Partner.
+
+**************
+
+Company: Traice HQ
+Job Title: Anthropic Certified Claude Architect & Developer
+Location: Toronto, ON, Canada
+10/2026 - 12/2026
+- Client consulting engagement through Xennial Innovations Inc.
+- Architected and implemented agentic SDLC and PDLC software factories connecting requirements, architecture, implementation, testing, review, deployment and maintenance.
+- Built coding agents that navigate repositories, implement features, diagnose defects, generate regression tests and address review feedback using Claude Code, Claude Agent SDK, Codex, Cursor and GitHub Copilot.
+- Engineered harnesses with sandboxed execution, scoped permissions, secrets handling, hooks, skills, plugins, subagents and human approval gates.
+- Optimized context engineering through repository indexing, prompt caching, semantic compression, progressive disclosure and context isolation.
+- Implemented custom agentic loops, supervisor-worker orchestration, parallel dispatch, structured outputs and deterministic quality gates.
+- Designed LLM routing with LiteLLM across Claude, OpenAI, Gemini, Bedrock and private models; evaluated Ollama and Grok-based agents.
+- Built MCP servers and optimized tool discovery connecting Jira, GitHub, APIs, databases and CI/CD.
+- Designed hybrid RAG, vector search, reranking and grounding evaluation to reduce hallucinations.
+- Implemented checkpointing, state persistence, retries, interruption recovery and idempotent tool execution.
+- Established evaluation harnesses for task completion, correctness, security, latency, cost, regression rates and reviewer effort; instrumented OpenTelemetry and OpenInference.
+- Partnered with engineering leaders and customers on discovery, demos, technical guides, product feedback and production rollout.
+- Identified RPA and intelligent automation opportunities with UiPath, Power Automate and Copilot Studio; evaluated and piloted Jev AI integration.
+- Decreased the release risk profile by 100%, eliminating all customer-impacting incidents.
+- Brought three new Traice AI integrations to market in two months, including Claude, Grok and Gemini, speeding time to market by 60%.
+
+**************
+
+Company: Bank of America
+Job Title: Technical Lead for AI Adoption & Advocacy
+Location: Dallas, TX
+03/2026 - 09/2026
+- Client consulting engagement through Xennial Innovations Inc.
+- Led enterprise AI adoption and developer enablement with GitHub Copilot, Microsoft 365 Copilot, Copilot Studio and Claude Code; evaluated Codex and Cursor subject to enterprise approval.
+- Defined AI adoption strategy, champion networks, workshops, executive coaching and role-based enablement.
+- Established governance for responsible AI, model risk, data privacy, intellectual property, audit readiness and secure tool use in financial services.
+- Integrated agentic SDLC practices across requirements, code generation, test automation, code review, modernization and maintenance.
+- Designed adoption KPIs covering active licensed users, weekly engagement, feature utilization, PR throughput, reviewer effort, quality and ROI.
+- Developed risk-based autonomy patterns, scoped permissions, sandboxing, human review and deterministic quality gates.
+- Evaluated hybrid RAG, MCP, vector databases and secure knowledge retrieval for engineering documentation.
+- Identified RPA and intelligent automation opportunities with UiPath, Power Automate and Copilot Studio; evaluated Jev AI integration.
+- Developed evaluation benchmarks for generated code, security findings, regression rates and productivity.
+- Used telemetry and stakeholder feedback to prioritize high-value use cases, technical guides and reusable reference implementations.
+- Developed a structured Copilot adoption program combining role-based enablement, workshops and AI champion networks, increasing active usage by 78%.
+- Defined the Agentic operating model for 32 delivery teams and 12 solution trains, delivering new Agentic decision-making integrations for over 30 products and services.
+
+**************
+
+Company: Informa TechTarget
+Job Title: Principal Agentic AI Engineer with AWS & Amazon Bedrock
+Location: Boston, MA
+05/2025 - 02/2026
+- Client consulting engagement through Xennial Innovations Inc.
+- Designed AWS-native agentic applications with Amazon Bedrock, model APIs, tool calling, structured outputs and custom agentic loops.
+- Built Python/FastAPI and Java/Spring AI services for enterprise workflow automation.
+- Implemented hybrid RAG using embeddings, semantic chunking, vector search, reranking and metadata filters.
+- Integrated MCP tools and multi-agent orchestration with secure APIs, least privilege and human approval.
+- Designed event-driven execution using Lambda, Step Functions, SQS and EventBridge; evaluated Bedrock AgentCore for applicable late-engagement workloads.
+- Implemented evaluation-driven development, guardrails, grounding checks and regression testing.
+- Optimized model selection, context caching, inference costs and vector database performance.
+- Deployed containerized services on ECS/EKS with CI/CD, infrastructure as code, CloudWatch and OpenTelemetry.
+- Coordinated product discovery, technical demonstrations, production readiness and developer enablement with Claude Code and GitHub Copilot.
+- Designed reusable AWS-native agent integration patterns combining model routing, context optimization and evaluation suites.
+- Developed hybrid retrieval and automated deployment patterns to improve grounded responses and streamline production delivery.
+
+**************
+
+Company: Canopy Life Sciences
+Job Title: Generative AI Developer & Forward-Deployed Engineer with OpenAI
+Location: Danbury, CT
+02/2024 - 04/2025
+- Client consulting engagement through Xennial Innovations Inc.
+- Designed LLM applications for life sciences document analysis, knowledge discovery and workflow automation using OpenAI and other model APIs.
+- Developed RAG pipelines with semantic chunking, embeddings, HyDE, vector search, metadata filtering and feedback validation.
+- Built Python and Java APIs for document ingestion, entity extraction, classification, structured outputs and automated reporting.
+- Evaluated GCP Vertex AI, AlloyDB, BigQuery, Cloud Storage and Azure OpenAI for secure enterprise AI workloads.
+- Implemented grounded response generation, citation checks, human validation and evaluation datasets to reduce hallucinations.
+- Integrated tool calling and iterative agent execution; evaluated MCP after its introduction in late 2024.
+- Deployed services with Docker, Kubernetes, GKE or AKS, Terraform and CI/CD; monitored latency, errors and cost.
+- Partnered with domain specialists on discovery, prototypes, acceptance criteria and production rollout.
+- Developed feedback validation and retrieval tuning workflows to improve grounded answer accuracy and reduce unsupported responses.
+- Designed reusable document ingestion and evaluation pipelines to streamline manual document review.
+
+**************
+
+Company: Canadian National Railroad
+Job Title: Senior Project Manager for Data Science & Machine Learning
+Location: Montreal, QC, Canada
+03/2023 - 01/2024
+- Client consulting engagement through Xennial Innovations Inc.
+- Led data science and machine learning delivery for logistics, operational analytics, forecasting and process optimization.
+- Coordinated data engineering and ML teams on GCP architecture using BigQuery, Cloud Storage, Dataflow, Pub/Sub and Vertex AI.
+- Defined model evaluation, data quality, feature engineering and operational acceptance criteria.
+- Managed Agile delivery, product backlogs, release planning, dependencies, budgets and stakeholder communication.
+- Evaluated early generative AI and RAG use cases for operational knowledge access and document processing.
+- Established MLOps practices with model registry, pipeline automation, monitoring and reproducible training.
+- Coordinated security, IAM, data governance and operational readiness across distributed teams.
+- Established repeatable model evaluation and data quality gates for logistics analytics and forecasting workflows.
+- Designed MLOps automation to streamline model deployment and operational reporting.
+
+**************
+
+Company: Bombardier Aerospace
+Job Title: Principal Enterprise Architect with AWS, GCP & Azure
+Location: Montreal, QC, Canada
+05/2021 - 02/2023
+- Client consulting engagement through Xennial Innovations Inc.
+- Defined enterprise cloud architecture, modernization roadmaps and integration standards across AWS, Azure and GCP.
+- Designed secure landing zones, network segmentation, IAM, encryption, private connectivity and disaster recovery patterns.
+- Guided Java/Spring Boot microservices, event-driven integration, Kafka and API management.
+- Architected container platforms using EKS, AKS and GKE with Docker, Helm and Kubernetes.
+- Standardized infrastructure as code with Terraform, CloudFormation and Azure Bicep; implemented CI/CD and GitOps.
+- Coordinated architecture reviews, cost optimization, observability, security governance and operational readiness.
+- Evaluated data platforms and machine learning capabilities using SageMaker and Vertex AI where applicable.
+- Established reusable multi-cloud architecture standards and infrastructure automation patterns to streamline provisioning and release delivery.
+- Designed cloud cost optimization and governance practices focused on rightsizing and operational resilience.
+
+**************
+
+Company: Ortho Clinical Diagnostics
+Job Title: Site Reliability Engineer & Azure Security Analyst
+Location: Rochester, NY
+07/2018 - 04/2021
+- Client consulting engagement through Xennial Innovations Inc.
+- Supported reliability, availability and security of Azure-hosted enterprise applications and infrastructure.
+- Defined SLI/SLO monitoring, incident response, root cause analysis, alerting and operational runbooks.
+- Implemented Azure Monitor, Log Analytics, Application Insights and diagnostic logging for proactive detection.
+- Managed Azure Active Directory, RBAC, MFA, Conditional Access, Key Vault and Azure Security Center controls.
+- Supported secure networking with VNets, NSGs, firewalls, VPNs and private connectivity.
+- Automated infrastructure and release workflows using ARM templates, Terraform, PowerShell, Azure DevOps and Jenkins.
+- Supported patch governance, vulnerability remediation, backup, disaster recovery and failover testing.
+- Collaborated with application, security and operations teams on production readiness and compliance.
+- Established repeatable Azure security baselines and operational readiness checks.
+- Designed monitoring and runbook automation to streamline incident response and infrastructure provisioning.
+
+**************
+
+Company: Steritech Canada
+Job Title: DevOps Engineer and Release Train Manager
+Location: Milton, ON, Canada
+04/2016 - 06/2018
+- Facilitated Agile Release Train planning, cross-team dependency management, PI planning and release coordination.
+- Coached Scrum and Kanban teams on flow, backlog health, continuous improvement and delivery metrics.
+- Coordinated engineering, QA, product and operations teams on CI/CD, quality gates and release readiness.
+- Supported cloud delivery and modernization discussions involving AWS, Azure, GCP, Docker, Jenkins, Git and Kubernetes where applicable.
+- Tracked risks, impediments, stakeholder communication and executive delivery reporting.
+
+**************
+
+Company: TD Bank
+Job Title: Enterprise Solutions Architect for Banking & Finance
+Location: Toronto, ON, Canada
+06/2014 - 03/2016
+- Translated banking requirements into secure enterprise application and integration architectures.
+- Guided Java, Spring, REST/SOAP, messaging, relational databases and service-oriented architecture.
+- Defined security, identity, availability, audit and integration standards for regulated financial services.
+- Evaluated AWS and Microsoft Azure cloud capabilities, including EC2, S3, VPC, Azure Virtual Machines and Azure SQL Database, where applicable.
+- Coordinated architecture reviews, technical roadmaps, delivery risks and stakeholder alignment.
+
+**************
+
+Company: TechTarget Inc.
+Job Title: Technical Consultant & Industry Analyst
+Location: Newton, MA
+09/2012 - 05/2014
+- Analyzed enterprise software, Java, cloud computing, application servers, virtualization and emerging development practices.
+- Produced technical guidance, research, demonstrations and educational content for software professionals.
+- Evaluated enterprise technologies including AWS EC2/S3, Windows Azure, Google App Engine, Java EE, Spring, Hibernate and REST services.
+- Collaborated with technology vendors, developers and enterprise architects to communicate technical tradeoffs.
+
+**************
+
+Company: TechTarget Inc.
+Job Title: Editor-in-Chief, TheServerSide
+Location: Newton, MA
+04/2010 - 08/2012
+- Led editorial strategy and technical content for enterprise Java and software engineering audiences.
+- Developed and reviewed coverage of Java EE, Spring, Hibernate, JPA, application servers, SOA, REST, Agile and emerging cloud platforms.
+- Coordinated contributors, industry experts, technical interviews and publication schedules.
+- Created educational material and technical demonstrations for enterprise developers.
+
+**************
+
+Company: TechTarget Inc.
+Job Title: Community Manager & Engagement Specialist
+Location: Newton, MA
+01/2009 - 03/2010
+- Developed technical community engagement programs for Java and enterprise software professionals.
+- Facilitated discussions, expert contributions, technical content and developer education.
+- Tracked community engagement and collaborated with editorial and technology stakeholders.
+- Covered Java, Spring, WebSphere, JBoss, Hibernate, XML, web services and enterprise development practices.
+
+**************
+
+Company: IBM
+Job Title: Full Stack Java Developer & Enterprise Software Engineer
+Location: Calgary, AB, Canada
+12/2005 - 12/2008
+- Designed and developed enterprise Java applications using Java EE/J2EE, Spring, JDBC, Hibernate and web technologies appropriate to the period.
+- Built and integrated SOAP web services, XML, JMS and relational database components.
+- Supported IBM WebSphere Application Server, enterprise deployment, troubleshooting and application performance.
+- Participated in requirements analysis, architecture, testing, code review and release coordination.
+- Used Maven, Ant, JUnit, Eclipse and version control to support repeatable software delivery.
+
+**************
+
+Company: Perficient Inc.
+Job Title: Certified Technical Trainer for IBM, WebSphere, Java & Python Technologies
+Location: Vancouver, BC, Canada
+01/2001 - 11/2005
+- Delivered technical training and consulting on Java, J2EE, IBM WebSphere and enterprise application development.
+- Developed hands-on labs, course materials and demonstrations covering servlets, JSP, EJB, JDBC, JMS and XML.
+- Coached developers on object-oriented programming, application server administration, deployment and troubleshooting.
+- Supported enterprise customers with technical enablement, architecture guidance and knowledge transfer.
+- Created educational material and technical demonstrations for enterprise developers.
+
+**************
+
+
+EDUCATION
+
+Bachelor of Science
+Western University
+Chemistry
+3.8 GPA
+September 1, 1992 - April 30, 1996
+
+
+Associate Degree 
+Durham College
+Information Systems
+3.8 GPA
+September 1, 1996 - April 30, 1998
+
+
+
+
+CERTIFICATIONS
+
+Claude Certified Associate
+Claude Certified Architect Foundations
+Claude Certified Architect Professional
+Claude Certified Developer Foundations
+Claude Certified Developer Professional
+Certified Claude Partner
+AWS Certified Generative AI Developer - Professional
+AWS Certified Agentic AI Architect
+GitHub Certified Copilot Developer
+Professional Scrum Master II
+Professional Scrum Product Owner
+Oracle Certified Java Professional
+Sun Certified Java Programmer
+AWS Certified Solutions Architect
+AWS Certified AI Practitioner
+AWS Certified DevOps Engineer
+AWS Certified Machine Learning Engineer
+AWS Certified Data Engineer Associate
+AWS Certified Developer Associate
+AWS Certified CloudOps Engineer
+AWS Certified Cloud Practitioner
+AWS Certified Security - Specialty
+AWS Certified Advanced Networking
+UiPath Certified Professional Developer
+IBM Certified WebSphere Administrator
+Microsoft Certified Systems Engineer
+
+
+
+SKILLS
+
+Agentic AI, Agentic SDLC, PDLC, Harness Engineering, Context Engineering, MCP, multi-agent orchestration, custom agentic loops, hybrid RAG, LLM routing, prompt caching, evaluation harnesses, AI governance, AgentOps, LLMOps, AI FinOps, developer productivity, GitHub Copilot, Microsoft 365 Copilot, Claude Code, Codex, Cursor, AWS, Azure, GCP, Java, Spring, Python, TypeScript, DevSecOps, SRE, Agile, Scrum, SAFe, enterprise architecture, Claude Agent SDK, LiteLLM, LangGraph, LlamaIndex, OpenTelemetry, OpenInference, Ollama, Grok, Docker,\\\ Kubernetes, GitHub Actions, PostgreSQL, pgvector, Copilot Studio, Azure OpenAI, Microsoft Foundry, UiPath, Power Automate, Jev AI, Azure DevOps, GitHub Enterprise, SonarQube, Jira, Amazon Bedrock, SageMaker, AgentCore, Lambda, Step Functions, SQS, EventBridge, API Gateway, S3, DynamoDB, OpenSearch, Aurora PostgreSQL, ECS, EKS, IAM, KMS, CloudWatch, Terraform, CDK, FastAPI, Spring AI, OpenAI API, Vertex AI, AlloyDB, BigQuery, GCS, GKE, AKS, LangChain, vector databases, MCP (late engagement), GCP Vertex AI, Cloud Storage, Dataflow, Pub/Sub, Dataproc, Cloud Composer, Cloud Functions, Cloud Run, Cloud Monitoring, SQL, TensorFlow, scikit-learn, Kanban, AWS EC2, RDS, VPC, CloudWatch; Azure AKS, Azure SQL, Key Vault, Azure Monitor, Azure Policy, Azure DevOps; GCP GKE, Cloud IAM, Cloud Monitoring; Terraform, Bicep, CloudFormation, Kafka, Spring Boot, Azure Virtual Machines, Azure Active Directory, Azure Security Center, Log Analytics, Application Insights, Azure Backup, Azure Site Recovery, ARM, PowerShell, Jenkins
+
+
+
+
+Website: https://www.theserverside.com
+Social: https://youtube.com/@cameronmcnz
+
+LinkedIn: https://www.linkedin.com/in/cameronwmckenzie
+
+Work arrangements: On-site, hybrid and remote
+
+PROFESSIONAL SUMMARY
+
+Agentic AI leader, director of engineering teams, architect of lightweight solutions and advocate for modern AI tools including Claude, Copilot and Agentic Software Factories. Brings over 20 years of enterprise technology experience, aligning technology with business strategy, empowering people and accelerating innovation to deliver meaningful business outcomes.
+
